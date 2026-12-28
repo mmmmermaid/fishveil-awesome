@@ -10,10 +10,18 @@
 |---|---|---|
 | [Godot](https://github.com/godotengine/godot) | 开源 2D/3D 游戏引擎，场景与脚本皆纯文本，对 AI 协作友好 | 独立游戏开发 |
 | [Dialogic 2](https://github.com/dialogic-godot/dialogic) | Godot 对话/视觉小说插件，结构成熟，Alpha/Beta 阶段 API 可能变化 | AVG 对话系统参考 |
+| [Dialogue Manager](https://github.com/nathanhoad/godot_dialogue_manager) | 轻量分支对话，只管对话逻辑不管演出，剧本式纯文本 | 非 VN 游戏的 NPC 对话 |
 | [godot-ai](https://github.com/hi-godot/godot-ai) | Godot 的 MCP 服务器，让 AI 工具直接操作引擎 | AI 辅助 Godot 开发 |
 | [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | 先用程序化白模骨架锁方向/步态/脚底，再让生图模型覆盖外观，脚本切帧拼精灵表 | AI 生成像素角色序列帧 |
 | [whisperwood-travelers《森语旅人》](https://github.com/Return7-T/whisperwood-travelers) | AI 协作做出的可试玩 HD-2D 游戏完整工程，适合拆场景与战斗 UI；素材授权分层，商用须替换 | HD-2D 实作参考 |
 | [hd2d-world-builder](https://github.com/Return7-T/hd2d-world-builder) | 先路线后建筑、白模试走再精模、每阶段检查脚本、验收看实机 | AI 辅助 HD-2D 地图制作 |
+| [3D Game Shaders For Beginners](https://github.com/lettier/3d-game-shaders-for-beginners) | Shader 原理教材，从光照讲到雾效/景深/Bloom/LUT 调色，示例可移植到 Godot | HD-2D 氛围与后处理调色 |
+| [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | AI 编码 Agent 的游戏开发技能零件库，Godot 技能最全，按需单取不全装 | Agent 辅助游戏开发 |
+| [Terrain3D](https://github.com/TokisanGames/Terrain3D) | Godot 4 地形编辑的事实标准，C++ 高性能，雕刻/绘制/植被全套 | Godot 户外地形 |
+| [Phantom Camera](https://github.com/ramokz/phantom-camera) | Godot 版 Cinemachine，虚拟相机按优先级切换、平滑过渡、多种跟随构图 | 镜头跟随与转场 |
+| [GodotSteam](https://godotsteam.com/) | Godot 接入 Steamworks 的事实标准，成就/云存档/排行榜，优先用 GDExtension 插件版 | 游戏上架 Steam |
+| [LimboAI](https://github.com/limbonaut/limboai) | Godot 行为树 + 层级状态机，可视化编辑与调试；简单 AI 手写代码更直接，复杂了再上它 | 敌人与 NPC 行为 |
+| [ProtonScatter](https://github.com/HungryProton/scatter) | Godot 程序化散布，划区域自动撒草木道具带避让，与 Terrain3D 成套 | 户外场景填充 |
 
 ## AVG 演出与叙事
 
@@ -43,7 +51,10 @@
 | [MinerU](https://github.com/opendatalab/MinerU) | PDF/Office/扫描件转 AI-ready Markdown/JSON，表格公式图片提取跨页拼接，文档解析标杆 | 给 AI 喂文档资料 |
 | [Argus](https://github.com/Ray-lea/Argus) | Rust 现代 Windows 任务管理器，历史回溯/SMART/文件占用/泄漏提示，无遥测 | Windows 性能排查 |
 | [rea](https://github.com/morluto/rea) | 逆向工程工具集，从应用行为到原生二进制 | 逆向分析 |
+| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 把没有 API 的网站逆向成带类型的 API 客户端：录页面请求、生成客户端、验证能跑，配合编码 Agent 使用 | 无 API 网站自动化 |
 | [muse-talk](https://github.com/nyosegawa/muse-talk) | 角色语音对话模板，句级情绪 + 日语 TTS | 语音角色房间 |
+| [AstrBot](https://github.com/AstrBotDevs/AstrBot) | 多平台 AI 聊天机器人框架，QQ / OneBot 生态与插件市场成熟，实测稳定 | 自建 AI 角色机器人 |
+| [rime-ice 雾凇拼音](https://github.com/iDvel/rime-ice) | 开箱即用的简体 Rime 输入法配置，长期维护的百万词库，完全离线，免去自己调教 Rime 的折腾 | 隐私友好的中文输入 |
 
 ## 工作方法
 

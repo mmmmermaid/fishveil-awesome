@@ -10,10 +10,18 @@
 |---|---|---|
 | [Godot](https://github.com/godotengine/godot) | オープンソースの2D/3Dゲームエンジン。シーンもスクリプトもプレーンテキストで、AIとの協業に向いている | インディーゲーム開発 |
 | [Dialogic 2](https://github.com/dialogic-godot/dialogic) | Godot向け対話／ビジュアルノベルプラグイン。構造は成熟しているが、Alpha/Beta期はAPIが変わりうる | AVG対話システムの参考 |
+| [Dialogue Manager](https://github.com/nathanhoad/godot_dialogue_manager) | 軽量な分岐対話。演出は持たず対話ロジックのみ、脚本風プレーンテキスト | VN以外のゲームのNPC対話 |
 | [godot-ai](https://github.com/hi-godot/godot-ai) | Godot用MCPサーバー。AIツールがエンジンを直接操作できる | AI支援のGodot開発 |
 | [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | プログラム生成の白モデル骨格で方向・歩容・足元を固定してから、画像モデルに外見を描かせ、スクリプトで切り分けてスプライトシート化 | AI生成のピクセルキャラ |
 | [whisperwood-travelers](https://github.com/Return7-T/whisperwood-travelers) | AI協業で作られた遊べるHD-2Dゲームの完全なプロジェクト。シーンと戦闘UIの分解に良い。素材のライセンスは階層的で、商用には差し替えが必要 | HD-2D実作の参考 |
 | [hd2d-world-builder](https://github.com/Return7-T/hd2d-world-builder) | 建築より先に動線、白モデルで歩いて確認してから精密モデル、各段階にチェック、受け入れは実機で | AI支援のHD-2Dマップ制作 |
+| [3D Game Shaders For Beginners](https://github.com/lettier/3d-game-shaders-for-beginners) | シェーダー原理の教科書。ライティングから霧・被写界深度・ブルーム・LUTまで、Godotへ移植可能 | HD-2Dの雰囲気とポストプロセス |
+| [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | AIコーディングエージェント向けゲーム開発スキルの部品庫。Godotが最も充実、必要なものだけ単品で取る | エージェント支援のゲーム開発 |
+| [Terrain3D](https://github.com/TokisanGames/Terrain3D) | Godot 4地形編集の事実上の標準。C++で高速、彫刻・ペイント・植生まで一式 | Godotの屋外地形 |
+| [Phantom Camera](https://github.com/ramokz/phantom-camera) | Godot版Cinemachine。仮想カメラが優先度で切り替わり、滑らかに遷移、多彩な追従構図 | カメラ追従と遷移 |
+| [GodotSteam](https://godotsteam.com/) | GodotのSteamworks連携の事実上の標準。実績・クラウドセーブ・ランキング、GDExtension版推奨 | Steamでのリリース |
+| [LimboAI](https://github.com/limbonaut/limboai) | Godot向けビヘイビアツリー＋階層ステートマシン。視覚編集とデバッグ付き。単純なAIは手書きが速く、複雑化したらこれ | 敵とNPCの挙動 |
+| [ProtonScatter](https://github.com/HungryProton/scatter) | Godot向けプロシージャル散布。エリアに草木や小物を自動配置、回避付き。Terrain3Dと好相性 | 屋外シーンの充填 |
 
 ## AVGの演出と物語
 
@@ -43,7 +51,10 @@
 | [MinerU](https://github.com/opendatalab/MinerU) | PDF／Office／スキャンをAI向けMarkdown／JSONへ。表・数式・画像の抽出、ページ跨ぎの結合。文書解析の基準 | AIに文書資料を渡すとき |
 | [Argus](https://github.com/Ray-lea/Argus) | Rust製のモダンなWindowsタスクマネージャー。履歴遡り、SMART、ファイル占有、リーク提示、テレメトリなし | Windowsの性能調査 |
 | [rea](https://github.com/morluto/rea) | リバースエンジニアリングのツール集。アプリの挙動からネイティブバイナリまで | 逆解析 |
+| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | APIのないサイトを型付きAPIクライアントに逆解析。ページのリクエストを記録し、クライアントを生成して動作検証。コーディングAgentと併用 | APIのないサイトの自動化 |
 | [muse-talk](https://github.com/nyosegawa/muse-talk) | 文単位の感情と日本語TTSを備えた、音声会話キャラのテンプレート | 音声キャラ部屋 |
+| [AstrBot](https://github.com/AstrBotDevs/AstrBot) | マルチプラットフォームAIチャットボットフレームワーク。QQ / OneBotエコシステムとプラグインマーケットが成熟し、実運用で安定 | 自前AIキャラボット |
+| [rime-ice（霧凇拼音）](https://github.com/iDvel/rime-ice) | そのまま使える簡体字Rime入力設定。長期メンテの百万語辞書、完全オフライン、Rimeを自分で調教する手間なし | プライバシー重視の中国語入力 |
 
 ## 仕事の手法
 

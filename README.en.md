@@ -10,10 +10,18 @@ A personal, curated list of open-source projects and methods. Inclusion standard
 |---|---|---|
 | [Godot](https://github.com/godotengine/godot) | Open-source 2D/3D game engine; scenes and scripts are plain text, friendly to AI collaboration | Indie game development |
 | [Dialogic 2](https://github.com/dialogic-godot/dialogic) | Dialogue/visual-novel plugin for Godot; mature structure, API may change during Alpha/Beta | AVG dialogue system reference |
+| [Dialogue Manager](https://github.com/nathanhoad/godot_dialogue_manager) | Lightweight branching dialogue; logic only, no staging, script-like plain text | NPC dialogue in non-VN games |
 | [godot-ai](https://github.com/hi-godot/godot-ai) | MCP server for Godot, letting AI tools operate the engine directly | AI-assisted Godot development |
 | [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Procedural blockout skeletons lock direction/gait/feet first, then an image model paints the appearance; scripts slice and assemble sprite sheets | AI-generated pixel character sprites |
 | [whisperwood-travelers](https://github.com/Return7-T/whisperwood-travelers) | A playable HD-2D game built with AI collaboration; good for studying scenes and battle UI. Asset licensing is layered — replace assets for commercial use | HD-2D implementation reference |
 | [hd2d-world-builder](https://github.com/Return7-T/hd2d-world-builder) | Routes before buildings, walkable blockout before detailed models, checks at every stage, acceptance on real hardware | AI-assisted HD-2D map building |
+| [3D Game Shaders For Beginners](https://github.com/lettier/3d-game-shaders-for-beginners) | A shader-principles textbook, from lighting to fog, depth of field, bloom and LUT grading; examples port to Godot | HD-2D atmosphere and post-processing |
+| [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | A parts bin of game-dev skills for AI coding agents, Godot coverage deepest; take single skills as needed, do not install all | Agent-assisted game development |
+| [Terrain3D](https://github.com/TokisanGames/Terrain3D) | The de facto terrain editor for Godot 4; high-performance C++, sculpting, painting and foliage in one | Outdoor terrain in Godot |
+| [Phantom Camera](https://github.com/ramokz/phantom-camera) | Cinemachine for Godot: virtual cameras switch by priority with smooth blends and varied follow framing | Camera follow and transitions |
+| [GodotSteam](https://godotsteam.com/) | The de facto Steamworks integration for Godot: achievements, cloud saves, leaderboards; prefer the GDExtension build | Shipping on Steam |
+| [LimboAI](https://github.com/limbonaut/limboai) | Behavior trees and hierarchical state machines for Godot, with visual editing and debugging; hand-written code wins for simple AI, reach for this when it grows | Enemy and NPC behavior |
+| [ProtonScatter](https://github.com/HungryProton/scatter) | Procedural scattering for Godot: fill an area with foliage and props, with avoidance; pairs with Terrain3D | Filling outdoor scenes |
 
 ## AVG Presentation & Narrative
 
@@ -43,7 +51,10 @@ A personal, curated list of open-source projects and methods. Inclusion standard
 | [MinerU](https://github.com/opendatalab/MinerU) | PDF/Office/scans to AI-ready Markdown/JSON; tables, formulas, images extracted, cross-page stitching. The document-parsing benchmark | Feeding documents to AI |
 | [Argus](https://github.com/Ray-lea/Argus) | Modern Windows task manager in Rust; history replay, SMART, file locks, leak hints, no telemetry | Windows performance troubleshooting |
 | [rea](https://github.com/morluto/rea) | Reverse-engineering toolkit, from app behavior down to native binaries | Reverse engineering |
+| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse-engineers websites without an API into typed API clients: records page requests, generates a client, verifies it works; pairs with coding agents | Automating sites without APIs |
 | [muse-talk](https://github.com/nyosegawa/muse-talk) | Voice-conversation character template with per-sentence emotion and Japanese TTS | Voice character room |
+| [AstrBot](https://github.com/AstrBotDevs/AstrBot) | Multi-platform AI chatbot framework; mature QQ / OneBot ecosystem and plugin market, proven stable in use | Self-hosted AI character bots |
+| [rime-ice](https://github.com/iDvel/rime-ice) | Ready-to-use Simplified Chinese Rime input method config with a maintained million-entry dictionary, fully offline, no hand-tuning Rime yourself | Privacy-friendly Chinese input |
 
 ## Working Methods
 
