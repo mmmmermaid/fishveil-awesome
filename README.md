@@ -41,7 +41,6 @@
 | [MinerU](https://github.com/opendatalab/MinerU) | PDF/Office/扫描件转 AI-ready Markdown/JSON，表格公式图片提取跨页拼接，文档解析标杆 | 给 AI 喂文档资料 |
 | [Argus](https://github.com/Ray-lea/Argus) | Rust 现代 Windows 任务管理器，历史回溯/SMART/文件占用/泄漏提示，无遥测 | Windows 性能排查 |
 | [rea](https://github.com/morluto/rea) | 逆向工程工具集，从应用行为到原生二进制 | 逆向分析 |
-| [Antigravity 中文汉化](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) | Antigravity 一键汉化 | 开发工具本地化 |
 | [muse-talk](https://github.com/nyosegawa/muse-talk) | 角色语音对话模板，句级情绪 + 日语 TTS | 语音角色房间 |
 
 ## 工作方法
