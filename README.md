@@ -1,0 +1,51 @@
+# Fishveil Awesome · 技术储备
+
+个人搜集整理的开源项目与方法清单。收录标准：真正看过、判断过，写清为什么留、什么时候用。不是链接堆积，过期或被替代的会删。
+
+## 游戏制作
+
+| 项目 | 一句话判断 | 适用场景 |
+|---|---|---|
+| [Godot](https://github.com/godotengine/godot) | 开源 2D/3D 游戏引擎，场景与脚本皆纯文本，对 AI 协作友好 | 独立游戏开发 |
+| [Dialogic 2](https://github.com/dialogic-godot/dialogic) | Godot 对话/视觉小说插件，结构成熟，Alpha/Beta 阶段 API 可能变化 | AVG 对话系统参考 |
+| [godot-ai](https://github.com/hi-godot/godot-ai) | Godot 的 MCP 服务器，让 AI 工具直接操作引擎 | AI 辅助 Godot 开发 |
+| [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | 先用程序化白模骨架锁方向/步态/脚底，再让生图模型覆盖外观，脚本切帧拼精灵表 | AI 生成像素角色序列帧 |
+| [whisperwood-travelers《森语旅人》](https://github.com/Return7-T/whisperwood-travelers) | AI 协作做出的可试玩 HD-2D 游戏完整工程，适合拆场景与战斗 UI；素材授权分层，商用须替换 | HD-2D 实作参考 |
+| [hd2d-world-builder](https://github.com/Return7-T/hd2d-world-builder) | 先路线后建筑、白模试走再精模、每阶段检查脚本、验收看实机 | AI 辅助 HD-2D 地图制作 |
+
+## AVG 演出与叙事
+
+| 项目 | 一句话判断 | 适用场景 |
+|---|---|---|
+| [Of Sense and Soul VN 摄影 devlog](https://itch.io/devlog/480454/sprites-camera-action-vn-cinematography-in-of-sense-and-soul.amp) | 景别与镜头变化跟随情绪，转场本身是叙事标点 | 视觉小说演出设计 |
+| [AniBG 同机位昼夜背景指南](https://anibg.com/guides/consistent-day-night-backgrounds/) | 先画主时间，再图生图只改光线；防窗外重画、凭空多灯、画面漂移 | 同场景多时段背景 |
+| [视觉小说声音 Cue Map](http://novelez.com/blog/visual-novel-sound-design-cue-map) | 声音分沉默/环境/音乐/音效四层，环境与沉默常比多加 BGM 重要 | 场景声音设计 |
+| [Konado](https://github.com/godothub/konado) | 中文团队 Godot 视觉小说框架，带模板与示例工程 | Godot AVG 落地参考 |
+| [Pixi'VN](https://github.com/DRincs-Productions/pixi-vn) | TypeScript + PixiJS 视觉小说引擎，强调 AI 辅助开发与浏览器试玩 | AI 工作流参考 |
+| [WebGAL](https://github.com/OpenWebGAL/WebGAL) | 中文网页端视觉小说引擎，图形化编辑器 | 网页 AVG 参考 |
+| [Ren'Py](https://github.com/renpy/renpy) | 成熟视觉小说引擎，存档/回滚/历史/快进等阅读系统功能标尺 | AVG 功能对照 |
+
+## 美术与字体
+
+| 项目 | 一句话判断 | 适用场景 |
+|---|---|---|
+| [ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) | AI 娘立绘补全设定图：三视图/表情/服装/道具拆解，CC BY-NC-SA 非商业 | 角色设定参考 |
+| [RepressedMouse](https://huggingface.co/Eas00000n/RepressedMouse) | Gemma-4-12B 微调的梗模型，看 AI 娘/二次元图生成伪学术式文案，Apache-2.0，量化版可本地跑 | 本地多模态整活 |
+| [方舟像素字体 ark-pixel-font](https://github.com/TakWolf/ark-pixel-font) | 开源泛中日韩像素字体，黑体风格 | 像素游戏中文显示 |
+| [霞鹜文楷 LxgwWenKai](https://github.com/lxgw/LxgwWenKai) | 基于 Klee One 衍生的开源中文字体，温润手写感 | 中文排版/游戏文本 |
+
+## 文档与工具
+
+| 项目 | 一句话判断 | 适用场景 |
+|---|---|---|
+| [MinerU](https://github.com/opendatalab/MinerU) | PDF/Office/扫描件转 AI-ready Markdown/JSON，表格公式图片提取跨页拼接，文档解析标杆 | 给 AI 喂文档资料 |
+| [Argus](https://github.com/Ray-lea/Argus) | Rust 现代 Windows 任务管理器，历史回溯/SMART/文件占用/泄漏提示，无遥测 | Windows 性能排查 |
+| [rea](https://github.com/morluto/rea) | 逆向工程工具集，从应用行为到原生二进制 | 逆向分析 |
+| [Antigravity 中文汉化](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) | Antigravity 一键汉化 | 开发工具本地化 |
+| [muse-talk](https://github.com/nyosegawa/muse-talk) | 角色语音对话模板，句级情绪 + 日语 TTS | 语音角色房间 |
+
+## 工作方法
+
+- **记忆体检**：AI 助手变笨常源于记忆堆积重复/过时/矛盾信息；每月盘点记忆文件，先出报告、确认后再改、改前备份。
+- **图片修正三行法**：改图前写清改哪条轴、保护哪些元素、什么样算改过头；同一缺陷来回摆两次，第三轮二选一不再改。
+- **等待分类**：等待分等判断/等材料/等时机/等回复，各写清为什么先不动、做完长什么样。
