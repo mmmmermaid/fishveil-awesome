@@ -1,0 +1,52 @@
+# Fishveil Awesome · 技術リザーブ
+
+[中文](README.md) · [English](README.en.md) · 日本語
+
+個人的に集めて整理した、オープンソースのプロジェクトと手法のリスト。収録基準は、実際に見て判断したものだけ。「なぜ残すか」「いつ使うか」を書く。リンクの山にはしない。古くなったもの、置き換えられたものは消す。
+
+## ゲーム制作
+
+| プロジェクト | 一言評価 | 使いどころ |
+|---|---|---|
+| [Godot](https://github.com/godotengine/godot) | オープンソースの2D/3Dゲームエンジン。シーンもスクリプトもプレーンテキストで、AIとの協業に向いている | インディーゲーム開発 |
+| [Dialogic 2](https://github.com/dialogic-godot/dialogic) | Godot向け対話／ビジュアルノベルプラグイン。構造は成熟しているが、Alpha/Beta期はAPIが変わりうる | AVG対話システムの参考 |
+| [godot-ai](https://github.com/hi-godot/godot-ai) | Godot用MCPサーバー。AIツールがエンジンを直接操作できる | AI支援のGodot開発 |
+| [nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | プログラム生成の白モデル骨格で方向・歩容・足元を固定してから、画像モデルに外見を描かせ、スクリプトで切り分けてスプライトシート化 | AI生成のピクセルキャラ |
+| [whisperwood-travelers](https://github.com/Return7-T/whisperwood-travelers) | AI協業で作られた遊べるHD-2Dゲームの完全なプロジェクト。シーンと戦闘UIの分解に良い。素材のライセンスは階層的で、商用には差し替えが必要 | HD-2D実作の参考 |
+| [hd2d-world-builder](https://github.com/Return7-T/hd2d-world-builder) | 建築より先に動線、白モデルで歩いて確認してから精密モデル、各段階にチェック、受け入れは実機で | AI支援のHD-2Dマップ制作 |
+
+## AVGの演出と物語
+
+| プロジェクト | 一言評価 | 使いどころ |
+|---|---|---|
+| [Of Sense and Soul VN撮影devlog](https://itch.io/devlog/480454/sprites-camera-action-vn-cinematography-in-of-sense-and-soul.amp) | 画角とカメラの動きは感情に従う。転換そのものが物語の句読点 | ビジュアルノベルの演出設計 |
+| [AniBG 同一画角の昼夜背景ガイド](https://anibg.com/guides/consistent-day-night-backgrounds/) | まず基準の時間帯を描き、画像変換で光だけ変える。窓外の描き直し、勝手に増える灯り、画面のずれに注意 | 同じ場所の時間帯違い背景 |
+| [ビジュアルノベルのサウンドCue Map](http://novelez.com/blog/visual-novel-sound-design-cue-map) | 音は静寂／環境音／音楽／効果音の四層。環境音と静寂は、BGMを増やすより大事なことが多い | シーンの音響設計 |
+| [Konado](https://github.com/godothub/konado) | 中国チームのGodot向けビジュアルノベルフレームワーク。テンプレートとサンプル付き | Godot AVG実装の参考 |
+| [Pixi'VN](https://github.com/DRincs-Productions/pixi-vn) | TypeScript + PixiJSのビジュアルノベルエンジン。AI支援開発とブラウザ試遊を重視 | AIワークフローの参考 |
+| [WebGAL](https://github.com/OpenWebGAL/WebGAL) | 中国のWeb向けビジュアルノベルエンジン。グラフィカルエディタ付き | Web AVGの参考 |
+| [Ren'Py](https://github.com/renpy/renpy) | 成熟したビジュアルノベルエンジン。セーブ／ロールバック／履歴／スキップなど読書システムの基準 | AVG機能の比較 |
+
+## 美術とフォント
+
+| プロジェクト | 一言評価 | 使いどころ |
+|---|---|---|
+| [ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) | AI娘の補完設定画。三面図／表情／服装／小物を分解。CC BY-NC-SA非商用 | キャラ設定の参考 |
+| [RepressedMouse](https://huggingface.co/Eas00000n/RepressedMouse) | Gemma-4-12Bを微調整したネタモデル。AI娘／アニメ画像から疑似学術風の文章を生成。Apache-2.0、量子化版はローカルで動く | ローカルマルチモーダルの遊び |
+| [ark-pixel-font（方舟ピクセルフォント）](https://github.com/TakWolf/ark-pixel-font) | オープンソースの汎中日韓ピクセルフォント。ゴシック体風 | ピクセルゲームの中国語表示 |
+| [LxgwWenKai（霞鹜文楷）](https://github.com/lxgw/LxgwWenKai) | Klee One派生のオープンソース中国語フォント。温かい手書き感 | 中国語組版／ゲームテキスト |
+
+## ドキュメントとツール
+
+| プロジェクト | 一言評価 | 使いどころ |
+|---|---|---|
+| [MinerU](https://github.com/opendatalab/MinerU) | PDF／Office／スキャンをAI向けMarkdown／JSONへ。表・数式・画像の抽出、ページ跨ぎの結合。文書解析の基準 | AIに文書資料を渡すとき |
+| [Argus](https://github.com/Ray-lea/Argus) | Rust製のモダンなWindowsタスクマネージャー。履歴遡り、SMART、ファイル占有、リーク提示、テレメトリなし | Windowsの性能調査 |
+| [rea](https://github.com/morluto/rea) | リバースエンジニアリングのツール集。アプリの挙動からネイティブバイナリまで | 逆解析 |
+| [muse-talk](https://github.com/nyosegawa/muse-talk) | 文単位の感情と日本語TTSを備えた、音声会話キャラのテンプレート | 音声キャラ部屋 |
+
+## 仕事の手法
+
+- **記憶の健康診断**：AIアシスタントが鈍くなる原因は、たいてい記憶の重複・陳腐化・矛盾の蓄積。毎月記憶ファイルを棚卸しし、まず報告、確認後に修正、修正前にバックアップ。
+- **画像修正の三行法**：画像を直す前に、変える軸、守る要素、「行き過ぎ」の姿を書く。同じ欠陥が二度振れたら、三度目は修正ではなく二択。
+- **待ちの分類**：待ちを「判断待ち／材料待ち／時期待ち／返信待ち」に分け、それぞれ触らない理由と完了の姿を書く。
