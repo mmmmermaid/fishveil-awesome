@@ -1,6 +1,6 @@
 # Fishveil Awesome · Tech Reserve
 
-[中文](README.md) · English · [日本語](README.ja.md)
+[简体中文](README.md) · [繁體中文](README.hant.md) · English · [日本語](README.ja.md)
 
 A personal, curated list of open-source projects and methods. Inclusion standard: actually reviewed and judged, with a note on why it stays and when to use it. Not a link dump — stale or superseded entries get removed.
 

@@ -1,6 +1,6 @@
 # Fishveil Awesome · 技术储备
 
-中文 · [English](README.en.md) · [日本語](README.ja.md)
+简体中文 · [繁體中文](README.hant.md) · [English](README.en.md) · [日本語](README.ja.md)
 
 个人搜集整理的开源项目与方法清单。收录标准：真正看过、判断过，写清为什么留、什么时候用。不是链接堆积，过期或被替代的会删。
 

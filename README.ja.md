@@ -1,6 +1,6 @@
 # Fishveil Awesome · 技術リザーブ
 
-[中文](README.md) · [English](README.en.md) · 日本語
+[简体中文](README.md) · [繁體中文](README.hant.md) · [English](README.en.md) · 日本語
 
 個人的に集めて整理した、オープンソースのプロジェクトと手法のリスト。収録基準は、実際に見て判断したものだけ。「なぜ残すか」「いつ使うか」を書く。リンクの山にはしない。古くなったもの、置き換えられたものは消す。
 
