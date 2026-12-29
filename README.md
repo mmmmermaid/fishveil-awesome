@@ -64,3 +64,4 @@
 - **记忆体检**：AI 助手变笨常源于记忆堆积重复/过时/矛盾信息；每月盘点记忆文件，先出报告、确认后再改、改前备份。
 - **图片修正三行法**：改图前写清改哪条轴、保护哪些元素、什么样算改过头；同一缺陷来回摆两次，第三轮二选一不再改。
 - **等待分类**：等待分等判断/等材料/等时机/等回复，各写清为什么先不动、做完长什么样。
+- **pstack 反 AI 垃圾代码**（[cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)）：Cursor 官方插件库技能包，作者 poteto（React 核心组）；22 个 playbook 约束编码 Agent，多模型交叉审查，技能为 markdown 可移植到其他 Agent。

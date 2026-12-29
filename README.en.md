@@ -64,3 +64,4 @@ A personal, curated list of open-source projects and methods. Inclusion standard
 - **Memory audit**: AI assistants getting dumber usually traces back to duplicated/outdated/contradictory memory; inventory memory files monthly, report first, edit only after confirmation, back up before changes.
 - **Three-line image fix**: before editing an image, write down the axis to change, the elements to protect, and what "too far" looks like; if the same defect swings twice, the third round is choosing between versions, not editing again.
 - **Waiting classification**: sort waits into waiting-for-judgment/materials/timing/reply, each with why it stays untouched and what "done" looks like.
+- **pstack, anti AI-slop coding** ([cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)): skill pack in Cursor's official plugin repo by poteto (React core team); 22 playbooks constraining coding agents, multi-model cross-review, skills are portable markdown.
