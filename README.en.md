@@ -86,3 +86,4 @@ A personal, curated list of open-source projects and methods. Inclusion standard
   - Tension and release: safe rooms after pressure (Resident Evil save rooms)
   - Keys that open the world: new abilities unlock old areas (Metroid)
   - Systems colliding: rules interact into emergent play (BotW fire+wind+grass)
+- **DESIGN.md design-language format** ([VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)): 134 brand DESIGN.md files to drop in a project root so AI agents generate UI in that design language; the value is learning the format and writing your own, with Anthropic/Notion/Arc/Svelte closest in spirit for indie projects.

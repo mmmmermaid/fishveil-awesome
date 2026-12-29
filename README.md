@@ -86,3 +86,4 @@
   - 紧张与释放：高压后给安全屋（生化危机存档点）
   - 打开世界的工具：新能力解锁旧区域（银河战士）
   - 系统碰撞：规则互相作用出 emergent 玩法（旷野之息火+风+草）
+- **DESIGN.md 设计语言格式**（[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)）：134 个品牌 DESIGN.md 集合，放进项目根目录让 AI agent 照设计语言生成 UI；价值在学格式，给自己的项目写一份 DESIGN.md，Anthropic/Notion/Arc/Svelte 的气质最接近独立项目。

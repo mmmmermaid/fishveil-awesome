@@ -86,3 +86,4 @@
   - 緊張と解放：高圧後の安全地帯（バイオハザード）
   - 世界を開く道具：新能力で旧エリア解放（メトロイド）
   - システムの衝突：規則の相互作用で emergent（BotW 火+風+草）
+- **DESIGN.md デザイン言語フォーマット**（[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)）：134ブランドの DESIGN.md 集、プロジェクトルートに置くと AI agent がそのデザイン言語で UI を生成。価値はフォーマットを学んで自分のプロジェクト用に書くこと。Anthropic/Notion/Arc/Svelte が独立系の気質に近い。

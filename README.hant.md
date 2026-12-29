@@ -86,3 +86,4 @@
   - 緊張與釋放：高壓後給安全屋（惡靈古堡存檔點）
   - 打開世界的工具：新能力解鎖舊區域（銀河戰士）
   - 系統碰撞：規則互相作用出 emergent 玩法（曠野之息火+風+草）
+- **DESIGN.md 設計語言格式**（[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)）：134 個品牌 DESIGN.md 集合，放進專案根目錄讓 AI agent 照設計語言生成 UI；價值在學格式，給自己的專案寫一份 DESIGN.md，Anthropic/Notion/Arc/Svelte 的氣質最接近獨立專案。
