@@ -22,6 +22,9 @@ A personal, curated list of open-source projects and methods. Inclusion standard
 | [GodotSteam](https://godotsteam.com/) | The de facto Steamworks integration for Godot: achievements, cloud saves, leaderboards; prefer the GDExtension build | Shipping on Steam |
 | [LimboAI](https://github.com/limbonaut/limboai) | Behavior trees and hierarchical state machines for Godot, with visual editing and debugging; hand-written code wins for simple AI, reach for this when it grows | Enemy and NPC behavior |
 | [ProtonScatter](https://github.com/HungryProton/scatter) | Procedural scattering for Godot: fill an area with foliage and props, with avoidance; pairs with Terrain3D | Filling outdoor scenes |
+| [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent skill pack: one still image becomes a full moveset sprite sheet plus maps, deterministic scripts gate and pack, exports to Godot; chains with the nb3 skeleton method | AI-generated 2D character animation |
+| [humanoit](https://github.com/azakhary/humanoit) | Open-source 3D character editor: body/face sculpting, strand-based hair, garment design and animation, free end-to-end | 3D character creation |
+| [dotta-experiments](https://github.com/aimrdy/dotta-experiments) | Hi-bit style skill rendering real 3D objects as crisp pixel art, WebGPU + Three.js | Pixel-art style reference |
 
 ## AVG Presentation & Narrative
 

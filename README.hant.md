@@ -22,6 +22,9 @@
 | [GodotSteam](https://godotsteam.com/) | Godot 接入 Steamworks 的事實標準，成就/雲端存檔/排行榜，優先用 GDExtension 插件版 | 遊戲上架 Steam |
 | [LimboAI](https://github.com/limbonaut/limboai) | Godot 行為樹 + 層級狀態機，視覺化編輯與除錯；簡單 AI 手寫程式更直接，複雜了再上它 | 敵人與 NPC 行為 |
 | [ProtonScatter](https://github.com/HungryProton/scatter) | Godot 程序化散布，劃區域自動撒草木道具帶避讓，與 Terrain3D 成套 | 戶外場景填充 |
+| [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent 技能包：一張靜態圖生成角色全套動作精靈圖與地圖，確定性腳本做門控/打包，可匯出 Godot；與 nb3 骨架法成鏈 | AI 生成 2D 角色動作 |
+| [humanoit](https://github.com/azakhary/humanoit) | 開源 3D 角色編輯器：體型面部雕刻、髮絲級頭髮、服裝設計與動畫，免費全流程 | 3D 角色製作 |
+| [dotta-experiments](https://github.com/aimrdy/dotta-experiments) | 真 3D 物體渲染成清晰像素畫的 hi-bit 風格技能，WebGPU + Three.js | 像素風格參考 |
 
 ## AVG 演出與敘事
 

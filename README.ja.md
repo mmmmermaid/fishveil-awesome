@@ -22,6 +22,9 @@
 | [GodotSteam](https://godotsteam.com/) | GodotのSteamworks連携の事実上の標準。実績・クラウドセーブ・ランキング、GDExtension版推奨 | Steamでのリリース |
 | [LimboAI](https://github.com/limbonaut/limboai) | Godot向けビヘイビアツリー＋階層ステートマシン。視覚編集とデバッグ付き。単純なAIは手書きが速く、複雑化したらこれ | 敵とNPCの挙動 |
 | [ProtonScatter](https://github.com/HungryProton/scatter) | Godot向けプロシージャル散布。エリアに草木や小物を自動配置、回避付き。Terrain3Dと好相性 | 屋外シーンの充填 |
+| [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Agent スキルパック：静止画1枚からキャラクターの全モーションのスプライトシートとマップを生成、決定的スクリプトで検証・梱包、Godot へ書き出し可能。nb3 の骨格法と連携 | AI による2Dキャラクターアニメーション生成 |
+| [humanoit](https://github.com/azakhary/humanoit) | オープンソースの3Dキャラクターエディタ：体型・顔の彫刻、毛束単位の髪、衣装デザインとアニメーションまで無料で一貫 | 3Dキャラクター制作 |
+| [dotta-experiments](https://github.com/aimrdy/dotta-experiments) | 実3Dオブジェクトを鮮明なピクセルアートとして描画する hi-bit スタイルのスキル、WebGPU + Three.js | ピクセルアートのスタイル参考 |
 
 ## AVGの演出と物語
 
