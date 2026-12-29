@@ -66,3 +66,23 @@ A personal, curated list of open-source projects and methods. Inclusion standard
 - **Waiting classification**: sort waits into waiting-for-judgment/materials/timing/reply, each with why it stays untouched and what "done" looks like.
 - **pstack, anti AI-slop coding** ([cursor/plugins/pstack](https://github.com/cursor/plugins/tree/main/pstack)): skill pack in Cursor's official plugin repo by poteto (React core team); 22 playbooks constraining coding agents, multi-model cross-review, skills are portable markdown.
 - **20 game design technique cards** ([Gogna](https://x.com/gognaa/status/2137959034422776174)): risk and reward, win-more, combo meter, perfect timing, pick-one-of-three, synergy, hard counters, one resource two uses, telegraphed danger, power spike, comeback, shrinking space, near miss, instant retry, unexpected reward, ghost racing, hidden shortcuts, tension and release, keys that open the world, systems colliding; each card covers principle, how to build it, AI prompt, exemplars and common mistakes — a checklist for prototyping mechanics.
+  - Risk and reward: one more hit pays, or kills you (Dark Souls greed)
+  - Win-more: advantages snowball (Slay the Spire deck coming online)
+  - Combo meter: sustained offense raises rank (DMC5 SSS)
+  - Perfect timing: big payoff inside the window (Sekiro deflect)
+  - Pick one of three: forced trade-offs (Vampire Survivors level-ups)
+  - Synergy: items combine into something new (Isaac item stacking)
+  - Hard counters: type matchups decide fights (Pokémon types)
+  - One resource, two uses: spend or save (Souls as currency and XP)
+  - Telegraphed danger: wind-ups give reaction time (Monster Hunter)
+  - Power spike: a key ability changes everything (BotW paraglider)
+  - Comeback: trailing players get catch-up tools (Mario Kart blue shell)
+  - Shrinking space: forced conflict (battle royale zone)
+  - Near miss: almost winning hooks another try (slot machines)
+  - Instant retry: death without breaking flow (Celeste)
+  - Unexpected reward: random jackpot (legendary from a chest)
+  - Ghost racing: race your own best (Mario Kart ghost)
+  - Hidden shortcuts: exploration pays off (Dark Souls shortcut doors)
+  - Tension and release: safe rooms after pressure (Resident Evil save rooms)
+  - Keys that open the world: new abilities unlock old areas (Metroid)
+  - Systems colliding: rules interact into emergent play (BotW fire+wind+grass)
