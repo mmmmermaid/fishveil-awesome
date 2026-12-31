@@ -58,6 +58,7 @@
 | [muse-talk](https://github.com/nyosegawa/muse-talk) | 角色語音對話模板，句級情緒 + 日語 TTS | 語音角色房間 |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | 多平台 AI 聊天機器人框架，QQ / OneBot 生態與插件市場成熟，實測穩定 | 自建 AI 角色機器人 |
 | [rime-ice 霧凇拼音](https://github.com/iDvel/rime-ice) | 開箱即用的簡體 Rime 輸入法配置，長期維護的百萬詞庫，完全離線，免去自己調教 Rime 的折騰 | 隱私友好的中文輸入 |
+| [Lin-K Lyrics 凛K](https://github.com/karaoke-studio/karaoke-studio) | 開源卡拉 OK 字幕工具：對照波形逐字打軸，原詞/注音/譯文同畫面，分角色配色，渲染一次配原唱與伴奏多版匯出 | 歌詞影片/日語歌練習/PV 字幕 |
 
 ## 工作方法
 

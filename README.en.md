@@ -58,6 +58,7 @@ A personal, curated list of open-source projects and methods. Inclusion standard
 | [muse-talk](https://github.com/nyosegawa/muse-talk) | Voice-conversation character template with per-sentence emotion and Japanese TTS | Voice character room |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | Multi-platform AI chatbot framework; mature QQ / OneBot ecosystem and plugin market, proven stable in use | Self-hosted AI character bots |
 | [rime-ice](https://github.com/iDvel/rime-ice) | Ready-to-use Simplified Chinese Rime input method config with a maintained million-entry dictionary, fully offline, no hand-tuning Rime yourself | Privacy-friendly Chinese input |
+| [Lin-K Lyrics](https://github.com/karaoke-studio/karaoke-studio) | Open-source karaoke subtitle studio: per-character timing against the waveform, lyrics/furigana/translation in one frame, per-singer colors, render once and export vocal and instrumental versions | Lyric videos / Japanese song practice / PV subtitles |
 
 ## Working Methods
 

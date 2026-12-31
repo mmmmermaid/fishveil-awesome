@@ -58,6 +58,7 @@
 | [muse-talk](https://github.com/nyosegawa/muse-talk) | 文単位の感情と日本語TTSを備えた、音声会話キャラのテンプレート | 音声キャラ部屋 |
 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | マルチプラットフォームAIチャットボットフレームワーク。QQ / OneBotエコシステムとプラグインマーケットが成熟し、実運用で安定 | 自前AIキャラボット |
 | [rime-ice（霧凇拼音）](https://github.com/iDvel/rime-ice) | そのまま使える簡体字Rime入力設定。長期メンテの百万語辞書、完全オフライン、Rimeを自分で調教する手間なし | プライバシー重視の中国語入力 |
+| [Lin-K Lyrics 凛K](https://github.com/karaoke-studio/karaoke-studio) | オープンソースのカラオケ字幕ツール：波形に合わせて一文字ずつタイミング、原詞/ルビ/訳文を同一画面に、歌手別配色、一度レンダリングして原唱版と伴奏版を書き出し | 歌詞動画/日本語の歌の練習/PV字幕 |
 
 ## 仕事の手法
 
